@@ -1,0 +1,17 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["study-104-bench"],
+  "steps": [
+    {"name": "choose domain Hotels_3", "actions": [{"click": "[data-domain=Hotels_3]"}], "expect": [{"text": ["#cell-title", "Hotels_3"]}]},
+    {"name": "switch base model to FLAN-T5-xxl", "actions": [{"click": "[data-model=flan-t5-xxl]"}], "expect": [{"text": ["#cell-title", "FLAN-T5-xxl"]}, {"text": ["#compare-table caption", "FLAN-T5-xxl"]}]},
+    {"name": "compare with Movies_1", "actions": [{"select": ["#compare", "Movies_1"]}], "expect": [{"text": ["#compare-table thead", "Movies_1"]}]},
+    {"name": "open methods", "actions": [{"click": ".disclosures details summary"}], "expect": [{"visible": ".disclosures details[open] p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "colorSchemes": ["dark"],
+  "minTabStops": 5
+}

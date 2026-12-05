@@ -1,0 +1,215 @@
+{
+ "validator": "validate/validate_extension.py",
+ "inputs": {
+  "results/rerun/extension/progress.jsonl": "780907e48c2268287f8e66a07c5d1820b77398ce686c68713f18f61f214e3d03",
+  "results/rerun/extension/summary.json": "9829749dd795ce32f607c23cc9fb90f6628b1b6d39fcb4e6c1bee0a6cd69bd3c"
+ },
+ "raw_inputs": {
+  "cache/datasets/tod-flow/outputs/FINAL_SGD_single_multi_sample/Buses_1_ChatGPT_entire-concise_5shot_T1_0510/DM_mapped_prediction_S1636423.npy": "120291bd2a9911db3e7bc56f69c5ba477bf8f301127fae1773c949c0143a1a15",
+  "cache/datasets/tod-flow/outputs/FINAL_SGD_single_multi_sample/Buses_1_flan-t5-xxl_entire-concise_5shot_T1_0510/DM_mapped_prediction_S1636423.npy": "fd6571c728211445ae4a36464463680e306efbf4b7b4049e53dbfc599a4b7b3c",
+  "cache/datasets/tod-flow/outputs/FINAL_SGD_single_multi_sample/Buses_2_ChatGPT_entire-concise_5shot_T1_0510/DM_mapped_prediction_S1636423.npy": "8d5562e7149fafa25ca3c36c220035b5a652b99c94bf16756550094fbe973118",
+  "cache/datasets/tod-flow/outputs/FINAL_SGD_single_multi_sample/Buses_2_flan-t5-xxl_entire-concise_5shot_T1_0510/DM_mapped_prediction_S1636423.npy": "74c13d6ad7ac7df1e5797a403c488259563ccd519392668b574c047a2c3ca99c",
+  "cache/datasets/tod-flow/outputs/FINAL_SGD_single_multi_sample/Calendar_1_ChatGPT_entire-concise_5shot_T1_0510/DM_mapped_prediction_S1636423.npy": "5dcfabc06e5c68b62b2df7cbcd6d16dd2c450753cf7b17af8433bf7365b8fb09",
+  "cache/datasets/tod-flow/outputs/FINAL_SGD_single_multi_sample/Calendar_1_flan-t5-xxl_entire-concise_5shot_T1_0510/DM_mapped_prediction_S1636423.npy": "f7cf291923e7650a7ec200588c20853ba0cacd39ffb9e70f063a84efeb3f5f81",
+  "cache/datasets/tod-flow/outputs/FINAL_SGD_single_multi_sample/Events_1_ChatGPT_entire-concise_5shot_T1_0510/DM_mapped_prediction_S1636423.npy": "d95070130e40c449102c6320cdf4220895826b37dc69fd2d9b45e62a8bfae566",
+  "cache/datasets/tod-flow/outputs/FINAL_SGD_single_multi_sample/Events_1_flan-t5-xxl_entire-concise_5shot_T1_0510/DM_mapped_prediction_S1636423.npy": "06623fc2c5691d3b8e5cf28e17b874b1791a0efad8fe899b2fd1d07c990a5826",
+  "cache/datasets/tod-flow/outputs/FINAL_SGD_single_multi_sample/Flights_1_ChatGPT_entire-concise_5shot_T1_0510/DM_mapped_prediction_S1636423.npy": "0b8b5edc2ce9772f19b74bf21bae63d1dfc4ffe412894d89e94393e1c5db0763",
+  "cache/datasets/tod-flow/outputs/FINAL_SGD_single_multi_sample/Flights_1_flan-t5-xxl_entire-concise_5shot_T1_0510/DM_mapped_prediction_S1636423.npy": "1a0d5698168451889a25b2944292e34e62bee8701ae7349c56142c61ef2ea989",
+  "cache/datasets/tod-flow/outputs/FINAL_SGD_single_multi_sample/Hotels_1_ChatGPT_entire-concise_5shot_T1_0510/DM_mapped_prediction_S1636423.npy": "9d551b9d8d30bdbec9a25a0cffa70d1d0f13cdd8c1f4a3e9d563593e751a4595",
+  "cache/datasets/tod-flow/outputs/FINAL_SGD_single_multi_sample/Hotels_1_flan-t5-xxl_entire-concise_5shot_T1_0510/DM_mapped_prediction_S1636423.npy": "7fa6d34ea41415dbad24f5386005816d132ed30a8bd6dd4359ac4e88001b536e",
+  "cache/datasets/tod-flow/outputs/FINAL_SGD_single_multi_sample/Hotels_3_ChatGPT_entire-concise_5shot_T1_0510/DM_mapped_prediction_S1636423.npy": "aa663122d300a4889c95328d4d00580b8de5d8f2a17db03890656a6f18dfb51d",
+  "cache/datasets/tod-flow/outputs/FINAL_SGD_single_multi_sample/Hotels_3_flan-t5-xxl_entire-concise_5shot_T1_0510/DM_mapped_prediction_S1636423.npy": "db45eeae793993c376dc1ab0e5b19f53529ae2c98cc93e214bc2476cfda46f83",
+  "cache/datasets/tod-flow/outputs/FINAL_SGD_single_multi_sample/Movies_1_ChatGPT_entire-concise_5shot_T1_0510/DM_mapped_prediction_S1636423.npy": "4fab1d048ee3752064b30ff1cd5cd78a9ca91fb46cb6fbe574b3ddbfcd66ea55",
+  "cache/datasets/tod-flow/outputs/FINAL_SGD_single_multi_sample/Movies_1_flan-t5-xxl_entire-concise_5shot_T1_0510/DM_mapped_prediction_S1636423.npy": "cfdf6d3b92303505dbdcd41ae52763ac88b95ffacd392ae94dd26830032ecfc8",
+  "cache/datasets/tod-flow/outputs/FINAL_SGD_single_multi_sample/Music_1_ChatGPT_entire-concise_5shot_T1_0510/DM_mapped_prediction_S1636423.npy": "8936d6694b26e33eb37c1dd2a8b822c91f2bc14b2532b2cccf896cfdb56e7f74",
+  "cache/datasets/tod-flow/outputs/FINAL_SGD_single_multi_sample/Music_1_flan-t5-xxl_entire-concise_5shot_T1_0510/DM_mapped_prediction_S1636423.npy": "31d6280d3491511728c78f13707ce9b38f20bfbf814bddf497386543f452c0dc",
+  "cache/datasets/tod-flow/outputs/FINAL_SGD_single_multi_sample/RentalCars_1_ChatGPT_entire-concise_5shot_T1_0510/DM_mapped_prediction_S1636423.npy": "e4fef3cf42bc186fc992ad0d28bc8fc8d0e3cfae707ddb56f3120bfdc2fbce8f",
+  "cache/datasets/tod-flow/outputs/FINAL_SGD_single_multi_sample/RentalCars_1_flan-t5-xxl_entire-concise_5shot_T1_0510/DM_mapped_prediction_S1636423.npy": "c7a3f694c063c5da9a8ab5a28977e8b33685f4487ea75afb55a1637fdfb7be5d",
+  "cache/datasets/tod-flow/outputs/FINAL_SGD_single_multi_sample/Restaurants_1_ChatGPT_entire-concise_5shot_T1_0510/DM_mapped_prediction_S1636423.npy": "f9684c8f31c7351900d28bd8b2054f323d13664f9a87026d8b9c9518804f87fa",
+  "cache/datasets/tod-flow/outputs/FINAL_SGD_single_multi_sample/Restaurants_1_flan-t5-xxl_entire-concise_5shot_T1_0510/DM_mapped_prediction_S1636423.npy": "4190e0b8d2654c06ae3fe306cd6ef11a521a6ef331150aab22ba15263a9b17d4",
+  "cache/datasets/tod-flow/outputs/FINAL_SGD_single_multi_sample/RideSharing_1_ChatGPT_entire-concise_5shot_T1_0510/DM_mapped_prediction_S1636423.npy": "cc6e6ee592c99129ad093745e01035dde71d5a3a0d2347a755916e4c8135a243",
+  "cache/datasets/tod-flow/outputs/FINAL_SGD_single_multi_sample/RideSharing_1_flan-t5-xxl_entire-concise_5shot_T1_0510/DM_mapped_prediction_S1636423.npy": "e877b9da180ae36d8a9590593d09ccf2aba2aa4923d3e039400377c3639dafc2",
+  "cache/datasets/tod-flow/outputs/FINAL_SGD_single_multi_sample/Services_1_ChatGPT_entire-concise_5shot_T1_0510/DM_mapped_prediction_S1636423.npy": "16a021646668391372a8912f21e41ba74d80d6b600bf300e56f1e2d1e15972ac",
+  "cache/datasets/tod-flow/outputs/FINAL_SGD_single_multi_sample/Services_1_flan-t5-xxl_entire-concise_5shot_T1_0510/DM_mapped_prediction_S1636423.npy": "5c28d5005036afb0bffa683c0acad4df6b043741b00605ca3fb5117df8a4a66d",
+  "cache/repos/TOD-Flow/graphs/SGD_final/CSILP/SGD_Buses_1/inferred_graph_CSILP_fgam=0.8_bgam=0.95_cneg=0_pos=3.0_dep=12_leaf=0.0003.npy": "d67bb8b56da3e56f938ec4c41f741a66d5f025a3dfb0701c485f4858ae014bec",
+  "cache/repos/TOD-Flow/graphs/SGD_final/CSILP/SGD_Buses_2/inferred_graph_CSILP_fgam=0.8_bgam=0.95_cneg=0_pos=3.0_dep=12_leaf=0.0003.npy": "5039770b43bbca343d086b147af5cbad1f1f533aef360cb9a9d93a19e3c4e2d7",
+  "cache/repos/TOD-Flow/graphs/SGD_final/CSILP/SGD_Calendar_1/inferred_graph_CSILP_fgam=0.8_bgam=0.95_cneg=0_pos=3.0_dep=12_leaf=0.0003.npy": "cb5c1c7f77fc98fa0a7dfc26833f505bfbc51495dc9846c8864ac1788aa2da80",
+  "cache/repos/TOD-Flow/graphs/SGD_final/CSILP/SGD_Events_1/inferred_graph_CSILP_fgam=0.8_bgam=0.95_cneg=0_pos=3.0_dep=12_leaf=0.0003.npy": "dc9698149b33aef2eea0fbc3080eece3e3dd2e45d15c65ef25bec48927f0b08a",
+  "cache/repos/TOD-Flow/graphs/SGD_final/CSILP/SGD_Flights_1/inferred_graph_CSILP_fgam=0.8_bgam=0.95_cneg=0_pos=3.0_dep=12_leaf=0.0003.npy": "d4f807e73cd302988b962d819ace5471dd4d3ebc5f509999cc1346c8313b72ff",
+  "cache/repos/TOD-Flow/graphs/SGD_final/CSILP/SGD_Hotels_1/inferred_graph_CSILP_fgam=0.8_bgam=0.95_cneg=0_pos=3.0_dep=12_leaf=0.0003.npy": "7b49fcb9b15b4566a8c19cdbc33ae9ab3db2fb20f8b9905dcd0b1bf318f6e7ea",
+  "cache/repos/TOD-Flow/graphs/SGD_final/CSILP/SGD_Hotels_3/inferred_graph_CSILP_fgam=0.8_bgam=0.95_cneg=0_pos=3.0_dep=12_leaf=0.0003.npy": "04f8c2e2135f7a3c1ef7a5133af3d1313cb7d17f9c5d22a37ffd5015ff031556",
+  "cache/repos/TOD-Flow/graphs/SGD_final/CSILP/SGD_Movies_1/inferred_graph_CSILP_fgam=0.8_bgam=0.95_cneg=0_pos=3.0_dep=12_leaf=0.0003.npy": "296d6f0596d08a68ec08098ff6dcd94770fe6d1292a1d01a9aa6680fc2945932",
+  "cache/repos/TOD-Flow/graphs/SGD_final/CSILP/SGD_Music_1/inferred_graph_CSILP_fgam=0.8_bgam=0.95_cneg=0_pos=3.0_dep=12_leaf=0.0003.npy": "f61c005b5db126fe9b9e0cdfc437a02e3b7e909c700d6f441829e33e02d4e8c3",
+  "cache/repos/TOD-Flow/graphs/SGD_final/CSILP/SGD_RentalCars_1/inferred_graph_CSILP_fgam=0.8_bgam=0.95_cneg=0_pos=3.0_dep=12_leaf=0.0003.npy": "a4deb9640dcf4af32dc1f3d033a912fe4a33270e3c0bc6872df9a9fc3768227f",
+  "cache/repos/TOD-Flow/graphs/SGD_final/CSILP/SGD_Restaurants_1/inferred_graph_CSILP_fgam=0.8_bgam=0.95_cneg=0_pos=3.0_dep=12_leaf=0.0003.npy": "96ef7646bfceba5a839b6d02cb0edbe2abb6df42c4ab5e4bc19c3f5b25d19148",
+  "cache/repos/TOD-Flow/graphs/SGD_final/CSILP/SGD_RideSharing_1/inferred_graph_CSILP_fgam=0.8_bgam=0.95_cneg=0_pos=3.0_dep=12_leaf=0.0003.npy": "b26a9d735149c9c3a8ec1f97019e52dc7c65af44d3823c7399324597bd524aa6",
+  "cache/repos/TOD-Flow/graphs/SGD_final/CSILP/SGD_Services_1/inferred_graph_CSILP_fgam=0.8_bgam=0.95_cneg=0_pos=3.0_dep=12_leaf=0.0003.npy": "87cd503d2f9ae448de3ec19813a03b2f4e8bedd78f04db700e84fd86c7850972",
+  "cache/repos/TOD-Flow/graphs/SGD_final/SHDILP/SGD_Buses_1/inferred_graph_SHDILP_bw=4_bd=4_cp=0.01_mins=0.9.npy": "3c78d179b5f364da449d41dc11a63278485b22f95e6dfa29749b50a189688792",
+  "cache/repos/TOD-Flow/graphs/SGD_final/SHDILP/SGD_Buses_2/inferred_graph_SHDILP_bw=4_bd=4_cp=0.01_mins=0.9.npy": "808bc8f4d17a8594f13e7cac3159bb3a4b2b89e4d677a6f297880f473592ee57",
+  "cache/repos/TOD-Flow/graphs/SGD_final/SHDILP/SGD_Calendar_1/inferred_graph_SHDILP_bw=4_bd=4_cp=0.01_mins=0.9.npy": "a6fb3d61eb8d83c2d661148f883deaf69201ad7bdb25387bd6b652c964715649",
+  "cache/repos/TOD-Flow/graphs/SGD_final/SHDILP/SGD_Events_1/inferred_graph_SHDILP_bw=4_bd=4_cp=0.01_mins=0.9.npy": "43cf980325cd02a1dfcfcfe71ca00162c7a961754037fdcc26d2907ccfac27f8",
+  "cache/repos/TOD-Flow/graphs/SGD_final/SHDILP/SGD_Flights_1/inferred_graph_SHDILP_bw=4_bd=4_cp=0.01_mins=0.9.npy": "a584f0e2fecf782c19987ff9fea3bbd93f28f9675e5308a1de70f366c85e79e2",
+  "cache/repos/TOD-Flow/graphs/SGD_final/SHDILP/SGD_Hotels_1/inferred_graph_SHDILP_bw=4_bd=4_cp=0.01_mins=0.9.npy": "49709274b08e0fa5963abba95a21790f5a0de424f1a1d64edcefe9e193c9f3b6",
+  "cache/repos/TOD-Flow/graphs/SGD_final/SHDILP/SGD_Hotels_3/inferred_graph_SHDILP_bw=4_bd=4_cp=0.01_mins=0.9.npy": "140855102fed48c40422f8d570702b925bbdd8a7d7de378c18dd77b6730db871",
+  "cache/repos/TOD-Flow/graphs/SGD_final/SHDILP/SGD_Movies_1/inferred_graph_SHDILP_bw=4_bd=4_cp=0.01_mins=0.9.npy": "485c3c8ddc98529368731fb355c63cb9303d578b89a9fe6cf0c613bd51228460",
+  "cache/repos/TOD-Flow/graphs/SGD_final/SHDILP/SGD_Music_1/inferred_graph_SHDILP_bw=4_bd=4_cp=0.01_mins=0.9.npy": "9fb6406fab9d9e2e517b046dc2c80131bdfb4f1cdc575ee7d17ca17dadca5e6e",
+  "cache/repos/TOD-Flow/graphs/SGD_final/SHDILP/SGD_RentalCars_1/inferred_graph_SHDILP_bw=4_bd=4_cp=0.01_mins=0.9.npy": "d3651ec9c65d2c315a855c12cf176c571107873208cb68e30e36a6f31a34f0d8",
+  "cache/repos/TOD-Flow/graphs/SGD_final/SHDILP/SGD_Restaurants_1/inferred_graph_SHDILP_bw=4_bd=4_cp=0.01_mins=0.9.npy": "d8c570c7ba4ae4f8b83290ced9686f899b434766ffa68d08f23d8a524fadcf32",
+  "cache/repos/TOD-Flow/graphs/SGD_final/SHDILP/SGD_RideSharing_1/inferred_graph_SHDILP_bw=4_bd=4_cp=0.01_mins=0.9.npy": "ca9856c59de0b900daf3b03c03d3f0b4b7ab94b2239d04091d28a87ea6151461",
+  "cache/repos/TOD-Flow/graphs/SGD_final/SHDILP/SGD_Services_1/inferred_graph_SHDILP_bw=4_bd=4_cp=0.01_mins=0.9.npy": "568d178729b4b1062367d0344d80902e589b57159fcafecede1a01b37fe3cdb0"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "cell count is 26 (13 domains x 2 models)",
+   "ok": true,
+   "detail": "26 rows, 26 unique"
+  },
+  {
+   "name": "cell membership equals cohort x {gpt-turbo, flan-t5-xxl}",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cell order follows the cohort order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "every per-cell value (A to D, sizes, n_turns, interaction) within 1e-12",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "identity: interaction = (A - B) - (C - D) in each row",
+   "ok": true,
+   "detail": "0 rows break it"
+  },
+  {
+   "name": "summary cohort list equals sha256 positions 5 to 17",
+   "ok": true,
+   "detail": "['Buses_1', 'Buses_2', 'Calendar_1', 'Events_1', 'Flights_1', 'Hotels_1', 'Hotels_3', 'Movies_1', 'Music_1', 'RentalCars_1', 'Restaurants_1', 'RideSharing_1', 'Services_1']"
+  },
+  {
+   "name": "summary cells field equals 26",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "per-domain interaction = mean of the 2 model cells, in cohort order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary endpoint (mean, se, bootstrap interval, positive count, verdict, floor) within 1e-12",
+   "ok": true,
+   "detail": "mismatched: []"
+  },
+  {
+   "name": "t intervals within 1e-05 of exact t quantiles (12 df)",
+   "ok": true,
+   "detail": "max abs difference 2.02e-06; exact t = 2.178813 and 1.782288"
+  },
+  {
+   "name": "t intervals equal, within 1e-12, intervals built from t rounded to 3 decimals (2.179, 1.782)",
+   "ok": true,
+   "detail": "explains the difference above; the verdict and precision floor do not change"
+  },
+  {
+   "name": "split: development slice is sha256 positions 1 to 4 and is the registered list",
+   "ok": true,
+   "detail": "['Flights_2', 'Hotels_2', 'Media_1', 'Music_2']"
+  },
+  {
+   "name": "split: cohort, development slice and unused positions are disjoint and cover 24 domains",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "every cell uses 10 samples per turn",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "hash: every sealed file matches results/freeze.json",
+   "ok": true,
+   "detail": "6 files, mismatched []"
+  },
+  {
+   "name": "hash: 26 raw prediction files and 52 graph files read, all distinct per cell",
+   "ok": true,
+   "detail": "78 file reads"
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": -0.00307337380130224,
+  "primary": {
+   "n_domains": 13,
+   "mean": -0.00307337380130224,
+   "se": 0.007035567611846362,
+   "ci95_t": [
+    -0.018402558777957507,
+    0.012255811175353026
+   ],
+   "ci90_t": [
+    -0.015612778402824283,
+    0.009466030800219802
+   ],
+   "ci95_bootstrap": [
+    -0.016398522515026232,
+    0.010284419843764528
+   ],
+   "positive_domains": 6,
+   "verdict": "size prior (equivalent within 0.03)",
+   "precision_floor_met": true,
+   "t_critical_exact": [
+    2.1788128296634177,
+    1.7822875556491589
+   ],
+   "ci95_t_rounded3": [
+    -0.018403875627515463,
+    0.012257128024910982
+   ],
+   "ci90_t_rounded3": [
+    -0.015610755285612458,
+    0.009464007683007977
+   ]
+  },
+  "per_domain_interaction": {
+   "Buses_1": -0.039587598248381956,
+   "Buses_2": -0.010411539233985218,
+   "Calendar_1": -0.0330339327807429,
+   "Events_1": 0.013273171377594789,
+   "Flights_1": 0.02567982633957279,
+   "Hotels_1": -0.022966636138937513,
+   "Hotels_3": 0.03158632186421462,
+   "Movies_1": -0.017161355856595922,
+   "Music_1": -0.015442504626735465,
+   "RentalCars_1": -0.03062864385372184,
+   "Restaurants_1": 0.01842830347210571,
+   "RideSharing_1": 0.013304013510071905,
+   "Services_1": 0.027006714758611883
+  },
+  "secondary": {
+   "gpt-turbo": {
+    "mean_interaction": 0.021737065451867075,
+    "positive_domains": 12,
+    "compliance": 0.8930882406797019,
+    "uniform_graph": 0.8802378425868642,
+    "size_only": 0.7623268030495469,
+    "uniform_raw": 0.771213470408576
+   },
+   "flan-t5-xxl": {
+    "mean_interaction": -0.02788381305447155,
+    "positive_domains": 6,
+    "compliance": 0.8319204745750977,
+    "uniform_graph": 0.757565264063576,
+    "size_only": 0.44198617826346226,
+    "uniform_raw": 0.3397471546974691
+   },
+   "mean_gt_size": 1.7851945313709139,
+   "mean_size_compliance": 1.6314926176898195,
+   "mean_size_size_only": 1.9934998457645585
+  }
+ }
+}

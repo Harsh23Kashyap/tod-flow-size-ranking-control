@@ -1,0 +1,9 @@
+{
+ "slug": "study-104",
+ "institution": "University of Michigan",
+ "area": "task-oriented dialogue: dialogue flow graphs for next-act prediction",
+ "accent": "#3840f8",
+ "type_pairing": "Charter headings and text / Avenir Next Condensed labels / Menlo act names and figures (system stacks)",
+ "archetype": "dialogue annotation sheet split: question, paper result and our finding beside one saved domain's two-by-two rule square, then the paper half beside our half under setting-named headings, then a domain bench with domain list, model switch, evidence sheet, compare picker and export, one 13-domain interaction chart, then closed disclosures",
+ "signature": "rule square: the four ranking rules for one domain and model as a two-by-two grid (graph or no graph, largest set or uniform pooling), each cell a ballpoint-blue F1 bar with the chosen set size ticked against the ground-truth size line"
+}

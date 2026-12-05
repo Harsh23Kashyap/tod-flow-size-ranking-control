@@ -1,0 +1,123 @@
+{
+  "paper": {
+    "title": "TOD-Flow: Modeling the Structure of Task-Oriented Dialogues",
+    "version": "arXiv 2312.04668v1",
+    "url": "https://arxiv.org/abs/2312.04668v1",
+    "pdf_sha256": "7bcd4c0bb9ebdfb9d460e4f04fbbfaf1d08cd6ec490404758de12b198f086e54"
+  },
+  "depth": "express",
+  "sections_read": [
+    "Abstract",
+    "1 Introduction",
+    "2 Background",
+    "3 TOD-Flow Graph Learning",
+    "4 Graph-conditioned Dialog Modeling",
+    "5 Experiments (5.1 to 5.4 in full, 5.5 end-to-end read for context)",
+    "7 Conclusion",
+    "Limitations",
+    "A.1 Next Action Prediction (A.1.1 preprocessing, A.1.2 prompting)"
+  ],
+  "pages_total": 19,
+  "pages_read": 12,
+  "pages_skimmed": 7,
+  "pages_read_list": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    15
+  ],
+  "pages_skimmed_list": [
+    11,
+    13,
+    14,
+    16,
+    17,
+    18,
+    19
+  ],
+  "figures_total": 9,
+  "figures_inspected": [
+    "Figure 2 (graph-conditioned policy, viewed as image emnlp2023/figures/multisample.png)",
+    "Table 1 (confusion matrix, LaTeX source)",
+    "Table 2 (main next-action F1, LaTeX source; the reproduced result)",
+    "Table 3 (ablations on graphs and ranking, LaTeX source; the reproduced result)",
+    "Table 4 (end-to-end results, LaTeX source, context only)",
+    "Figure 4 (prompt example, caption only)"
+  ],
+  "code": {
+    "repo": "https://github.com/srsohn/TOD-Flow",
+    "commit": "466550f1c58fe119e10d51e4156c0ee474eda004",
+    "license": "none found (no LICENSE file at the repository root; setup.py declares none); private use only",
+    "files_read": [
+      {
+        "path": "README.md",
+        "lines": 109
+      },
+      {
+        "path": "setup.py",
+        "lines": 9
+      },
+      {
+        "path": "src/eval_GCDM_should.py",
+        "lines": 211
+      },
+      {
+        "path": "src/util/eval_utils.py (dact_traj_multi_sample_metrics_report, lines 222 to 300, and the imports)",
+        "lines": 84
+      },
+      {
+        "path": "src/util/graph_utils.py (imports and get_graph_sop, lines 281 to 311)",
+        "lines": 41
+      },
+      {
+        "path": "src/util/logic_utils.py (imports and function list)",
+        "lines": 96
+      },
+      {
+        "path": "src/GPT/GPTutils.py (imports and NUM_SAMPLES)",
+        "lines": 11
+      },
+      {
+        "path": "my_script/generate_SGD_graph_shdilp_final.sh",
+        "lines": 12
+      }
+    ]
+  },
+  "excluded": [
+    {
+      "path": "src/endtoend/",
+      "reason": "end-to-end experiment (Table 4) needs paid GPT-3.5 NLU calls or patched external evaluation; not on the reproduction path"
+    },
+    {
+      "path": "src/run_LLM_DM.py and src/GPT/",
+      "reason": "regenerates base LLM predictions with GPT-3.5 (paid) or FLAN-T5-xxl (GPU); released predictions are used instead"
+    },
+    {
+      "path": "src/graph/*_ilp.py and src/run_graph_prediction.py",
+      "reason": "graph inference; the released graphs are re-scored first, inference code is read only if a later stage regenerates graphs"
+    },
+    {
+      "path": "src/preprocessing/",
+      "reason": "preprocessed trajectories are released in datasets.tar"
+    },
+    {
+      "path": "Section 6 Related Work and Appendix B",
+      "reason": "skimmed only; no claims taken from them"
+    }
+  ],
+  "open_questions": [
+    "eval_GCDM_should.py prints hard-coded MultiWOZ base performances 0.446 (GPT) and 0.304 (T5), while Table 2 reports No Graph as 40.8% and 21.6%; the hard-coded values sit within 0.1 points of the Table 3 can-should-not ablation row (44.5, 30.4). Which numbers the released outputs give is unrun.",
+    "The README says the script output should match 'Ours' in Table 3; the PDF's Table 3 is the ablation table and its Ours row equals Table 2's (83.1, 89.2, 35.0, 48.2). Whether the released outputs reproduce these four numbers is unrun.",
+    "Graph and prediction .npy files are pickles loaded with allow_pickle=True; they must be loaded in a process with no credentials.",
+    "No variance, seeds or per-domain spread are reported for Tables 2 and 3; per-domain F1 can be computed from the released samples.",
+    "Compliance ranking picks the largest conditioned set; ties go to the lowest sample index. Whether the gain over Greedy comes from set size alone (recall) is not separated in the paper."
+  ]
+}

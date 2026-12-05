@@ -1,0 +1,4 @@
+$ python3 website/tools/check_export.py "qa/exports/tod-flow-Buses_1-vs-Hotels_1-gpt-turbo.json"
+exit 0
+export check PASS
+

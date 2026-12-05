@@ -1,0 +1,76 @@
+{
+ "dev_slice": [
+  "Flights_2",
+  "Hotels_2",
+  "Media_1",
+  "Music_2"
+ ],
+ "cells": 8,
+ "max_abs_diff": 0.0,
+ "rows": [
+  {
+   "domain": "Flights_2",
+   "model": "gpt-turbo",
+   "ours_compliance": 0.86875,
+   "authors_max": 0.86875,
+   "ours_uniform_graph": 0.8587516087516087,
+   "authors_uniform": 0.8587516087516087
+  },
+  {
+   "domain": "Flights_2",
+   "model": "flan-t5-xxl",
+   "ours_compliance": 0.7920433996383364,
+   "authors_max": 0.7920433996383364,
+   "ours_uniform_graph": 0.6400885935769657,
+   "authors_uniform": 0.6400885935769657
+  },
+  {
+   "domain": "Hotels_2",
+   "model": "gpt-turbo",
+   "ours_compliance": 0.8656716417910447,
+   "authors_max": 0.8656716417910447,
+   "ours_uniform_graph": 0.8591309726302768,
+   "authors_uniform": 0.8591309726302768
+  },
+  {
+   "domain": "Hotels_2",
+   "model": "flan-t5-xxl",
+   "ours_compliance": 0.7327044025157232,
+   "authors_max": 0.7327044025157232,
+   "ours_uniform_graph": 0.6475255005666792,
+   "authors_uniform": 0.6475255005666792
+  },
+  {
+   "domain": "Media_1",
+   "model": "gpt-turbo",
+   "ours_compliance": 0.9407665505226481,
+   "authors_max": 0.9407665505226481,
+   "ours_uniform_graph": 0.9413024085637823,
+   "authors_uniform": 0.9413024085637823
+  },
+  {
+   "domain": "Media_1",
+   "model": "flan-t5-xxl",
+   "ours_compliance": 0.9100719424460432,
+   "authors_max": 0.9100719424460432,
+   "ours_uniform_graph": 0.8711300309597523,
+   "authors_uniform": 0.8711300309597523
+  },
+  {
+   "domain": "Music_2",
+   "model": "gpt-turbo",
+   "ours_compliance": 0.945273631840796,
+   "authors_max": 0.945273631840796,
+   "ours_uniform_graph": 0.930073552263545,
+   "authors_uniform": 0.930073552263545
+  },
+  {
+   "domain": "Music_2",
+   "model": "flan-t5-xxl",
+   "ours_compliance": 0.8507157464212679,
+   "authors_max": 0.8507157464212679,
+   "ours_uniform_graph": 0.8198462929475587,
+   "authors_uniform": 0.8198462929475587
+  }
+ ]
+}
