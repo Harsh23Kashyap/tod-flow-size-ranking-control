@@ -2,6 +2,9 @@
 
 A replay and one controlled extension of TOD-Flow: Modeling the Structure of Task-Oriented Dialogues (Sohn, Lyu, Liu, Logeswaran, Kim, Shim and Lee; arXiv 2312.04668v1, EMNLP 2023). No model was run. Every number is rescored from the authors' released FLAN-T5-xxl and GPT-3.5 samples (10 per system turn) and their released inferred graphs for Schema-Guided Dialogue (SGD).
 
+- [Live study and interactive explorer](https://harsh23kashyap.github.io/tod-flow-size-ranking-control/)
+- [GitHub repository](https://github.com/Harsh23Kashyap/tod-flow-size-ranking-control)
+
 ## Question
 The paper's Compliance rule keeps the largest of 10 graph-repaired act sets. Does it gain more over Uniform pooling than keeping the largest raw sample gains with no graph?
 

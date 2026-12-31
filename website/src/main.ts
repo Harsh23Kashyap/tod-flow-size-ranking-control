@@ -121,7 +121,7 @@ function render(d: Data): void {
   app.innerHTML = `
   <section class="lead" aria-labelledby="q">
     <div class="lead-text">
-      <h1 id="q">Does TOD-Flow's largest-set ranking need the graphs?</h1>
+      <h1 id="q">Do graphs help TOD-Flow choose better dialogue actions?</h1>
       <p class="dek">TOD-Flow learns which dialogue acts may follow which, uses that graph to repair the act sets a language model samples for the next system turn, and then keeps the largest repaired set. We asked whether keeping the largest set helps just as much when no graph is applied.</p>
       <h2 class="kicker">What the paper reports, SGD</h2>
       <p>With graph repair and Compliance ranking, the paper reports next-act F1 of 83.1 for FLAN-T5-xxl and 89.2 for GPT-3.5 on Schema-Guided Dialogue. Its released files reproduce those figures (see the paper half below).</p>
