@@ -122,13 +122,14 @@ function render(d: Data): void {
   <section class="lead" aria-labelledby="q">
     <div class="lead-text">
       <h1 id="q">Do graphs help TOD-Flow choose better dialogue actions?</h1>
-      <p class="dek">TOD-Flow learns which dialogue acts may follow which, uses that graph to repair the act sets a language model samples for the next system turn, and then keeps the largest repaired set. We asked whether keeping the largest set helps just as much when no graph is applied.</p>
-      <h2 class="kicker">What the paper reports, SGD</h2>
-      <p>With graph repair and Compliance ranking, the paper reports next-act F1 of 83.1 for FLAN-T5-xxl and 89.2 for GPT-3.5 on Schema-Guided Dialogue. Its released files reproduce those figures (see the paper half below).</p>
-      <h2 class="kicker">Our no-graph control, 13 SGD domains</h2>
-      ${cite(d, "C1")}
-      ${cite(d, "C3")}
-      <p><a class="action" href="#bench">Open the domain bench</a></p>
+      <p class="dek">Across <strong>13 dialogue domains</strong>, picking the largest set of actions improved F1 by about the same amount with or without graph repair. The difference between those gains was <strong>−0.0031 F1</strong>, within the preset equivalence margin.</p>
+      <p><a class="action" href="#bench">Compare the four rules in a saved domain</a></p>
+      <details>
+        <summary>See the baseline and how the ranking was tested</summary>
+        <p>TOD-Flow uses a graph to repair the dialogue action sets sampled for the next turn. This study rescored the released samples, comparing the largest set with uniform pooling both with and without graph repair.</p>
+        ${cite(d, "C1")}
+        ${cite(d, "C3")}
+      </details>
     </div>
     <div class="lead-figure">
       <p class="fig-label">Saved example from the bench</p>
