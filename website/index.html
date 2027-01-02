@@ -11,6 +11,10 @@
   main .mono { word-break: break-all; }
 }
 </style>
+<style>
+  #study-loading-title { overflow-wrap: anywhere; }
+  body:has(#app:not([hidden])) #study-loading-title { display: none; }
+</style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -19,6 +23,7 @@
     <p class="mark-meta">Saved dialogue-act comparisons</p>
   </header>
   <main id="main" tabindex="-1">
+    <h1 id="study-loading-title">Does TOD-Flow's largest-set ranking need the graphs?</h1>
     <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
     <div id="error" class="error" hidden>
       <p>The saved results could not load. Check your connection and try again.</p>
